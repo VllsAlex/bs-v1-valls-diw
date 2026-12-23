@@ -1,6 +1,6 @@
 
 <script setup>
-import { imagenesCarrusel } from '/data/data.js'
+import { imagenesCarrusel } from '../data/data.js'
 </script>
 
 <template>
